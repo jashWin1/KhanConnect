@@ -1,0 +1,8 @@
+print("Hello!")
+name=(input("What's your name?"))  
+print("What subject can I help you in", name,"?") 
+subject=(input("I want help in")) 
+print("What topic in",subject,"?")
+topic=(input("The topic:")) 
+url="https://www.khanacademy.org/search?referer=%2Flogin&page_search_query="+topic
+print(url)
